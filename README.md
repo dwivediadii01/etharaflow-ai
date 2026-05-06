@@ -8,7 +8,7 @@ A futuristic AI-powered Team Task Manager built using **React + Vite + Tailwind 
 
 # 🌐 Live Demo
 
-🔗 https://your-vercel-link.vercel.app
+🔗 https://etharaflow-ai-rho.vercel.app
 
 ---
 
